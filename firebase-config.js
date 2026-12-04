@@ -15,7 +15,7 @@ export const firebaseConfig = {
 };
 
 // URL backend home server (via Cloudflare Tunnel), tanpa trailing slash
-export const API_BASE_URL = "https://api.home-server.my.id";
+export const API_BASE_URL = "https://api.home-cloud.my.id";
 
 export const STORAGE_LIMIT_BYTES = 64424509440; // 60 GB
 export const CHUNK_SIZE = 5 * 1024 * 1024;      // 5 MB
